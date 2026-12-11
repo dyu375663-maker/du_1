@@ -1,0 +1,6 @@
+{
+  "name": "두더지 가든 — 30초 두더지 잡기",
+  "description": "닉네임으로 즐기는 밝은 잔디밭 가든 테마의 30초 3x3 두더지 잡기 아케이드 게임과 브라우저 Top 3 랭킹 보드.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
